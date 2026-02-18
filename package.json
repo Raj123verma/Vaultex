@@ -1,0 +1,15 @@
+{
+  "name": "vaultex",
+  "version": "1.0.0",
+  "description": "Vaultex - Modern backup management dashboard",
+  "main": "index.js",
+  "scripts": {
+    "dev": "cd backup-dashboard && npm run dev",
+    "build": "cd backup-dashboard && npm run build",
+    "preview": "cd backup-dashboard && npm run preview",
+    "lint": "cd backup-dashboard && npm run lint"
+  },
+  "keywords": ["backup", "dashboard", "react", "vite"],
+  "author": "",
+  "license": "ISC"
+}
